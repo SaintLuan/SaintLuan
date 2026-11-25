@@ -2,24 +2,24 @@
   <rect x="0.5" y="0.5" width="339" height="199" rx="6" fill="#ffffff" stroke="#e4e2e2" stroke-opacity="1.00"/>
   <text x="20" y="30" font-size="15" font-weight="600" fill="#0366d6">Repos Per Language</text>
   <rect x="20" y="47" width="10" height="10" fill="#4F5D95" stroke="#ffffff" stroke-width="1"/>
-  <text x="36" y="55" font-size="11" fill="#586069">PHP 28.30%</text>
+  <text x="36" y="55" font-size="11" fill="#586069">PHP 27.78%</text>
   <rect x="20" y="67" width="10" height="10" fill="#3178c6" stroke="#ffffff" stroke-width="1"/>
-  <text x="36" y="75" font-size="11" fill="#586069">TypeScript 22.64%</text>
+  <text x="36" y="75" font-size="11" fill="#586069">TypeScript 22.22%</text>
   <rect x="20" y="87" width="10" height="10" fill="#f1e05a" stroke="#ffffff" stroke-width="1"/>
-  <text x="36" y="95" font-size="11" fill="#586069">JavaScript 16.98%</text>
-  <rect x="20" y="107" width="10" height="10" fill="#e34c26" stroke="#ffffff" stroke-width="1"/>
-  <text x="36" y="115" font-size="11" fill="#586069">HTML 11.32%</text>
-  <rect x="20" y="127" width="10" height="10" fill="#f7523f" stroke="#ffffff" stroke-width="1"/>
-  <text x="36" y="135" font-size="11" fill="#586069">Blade 9.43%</text>
+  <text x="36" y="95" font-size="11" fill="#586069">JavaScript 16.67%</text>
+  <rect x="20" y="107" width="10" height="10" fill="#f7523f" stroke="#ffffff" stroke-width="1"/>
+  <text x="36" y="115" font-size="11" fill="#586069">Blade 11.11%</text>
+  <rect x="20" y="127" width="10" height="10" fill="#e34c26" stroke="#ffffff" stroke-width="1"/>
+  <text x="36" y="135" font-size="11" fill="#586069">HTML 11.11%</text>
   <rect x="20" y="147" width="10" height="10" fill="#663399" stroke="#ffffff" stroke-width="1"/>
-  <text x="36" y="155" font-size="11" fill="#586069">CSS 9.43%</text>
+  <text x="36" y="155" font-size="11" fill="#586069">CSS 9.26%</text>
   <rect x="20" y="167" width="10" height="10" fill="#c6538c" stroke="#ffffff" stroke-width="1"/>
-  <text x="36" y="175" font-size="11" fill="#586069">SCSS 1.89%</text>
-  <path d="M250.00,55.00 A55.00,55.00 0 0 1 303.82,121.33 L279.36,116.18 A30.00,30.00 0 0 0 250.00,80.00 Z" fill="#4F5D95" stroke="#ffffff" stroke-width="1.5"/>
-  <path d="M303.82,121.33 A55.00,55.00 0 0 1 246.74,164.90 L248.22,139.95 A30.00,30.00 0 0 0 279.36,116.18 Z" fill="#3178c6" stroke="#ffffff" stroke-width="1.5"/>
-  <path d="M246.74,164.90 A55.00,55.00 0 0 1 200.35,133.65 L222.92,122.90 A30.00,30.00 0 0 0 248.22,139.95 Z" fill="#f1e05a" stroke="#ffffff" stroke-width="1.5"/>
-  <path d="M200.35,133.65 A55.00,55.00 0 0 1 196.95,95.50 L221.06,102.09 A30.00,30.00 0 0 0 222.92,122.90 Z" fill="#e34c26" stroke="#ffffff" stroke-width="1.5"/>
-  <path d="M196.95,95.50 A55.00,55.00 0 0 1 214.09,68.34 L230.42,87.27 A30.00,30.00 0 0 0 221.06,102.09 Z" fill="#f7523f" stroke="#ffffff" stroke-width="1.5"/>
-  <path d="M214.09,68.34 A55.00,55.00 0 0 1 243.49,55.39 L246.45,80.21 A30.00,30.00 0 0 0 230.42,87.27 Z" fill="#663399" stroke="#ffffff" stroke-width="1.5"/>
-  <path d="M243.49,55.39 A55.00,55.00 0 0 1 250.00,55.00 L250.00,80.00 A30.00,30.00 0 0 0 246.45,80.21 Z" fill="#c6538c" stroke="#ffffff" stroke-width="1.5"/>
+  <text x="36" y="175" font-size="11" fill="#586069">SCSS 1.85%</text>
+  <path d="M250.00,55.00 A55.00,55.00 0 0 1 304.16,119.55 L279.54,115.21 A30.00,30.00 0 0 0 250.00,80.00 Z" fill="#4F5D95" stroke="#ffffff" stroke-width="1.5"/>
+  <path d="M304.16,119.55 A55.00,55.00 0 0 1 250.00,165.00 L250.00,140.00 A30.00,30.00 0 0 0 279.54,115.21 Z" fill="#3178c6" stroke="#ffffff" stroke-width="1.5"/>
+  <path d="M250.00,165.00 A55.00,55.00 0 0 1 202.37,137.50 L224.02,125.00 A30.00,30.00 0 0 0 250.00,140.00 Z" fill="#f1e05a" stroke="#ffffff" stroke-width="1.5"/>
+  <path d="M202.37,137.50 A55.00,55.00 0 0 1 195.84,100.45 L220.46,104.79 A30.00,30.00 0 0 0 224.02,125.00 Z" fill="#f7523f" stroke="#ffffff" stroke-width="1.5"/>
+  <path d="M195.84,100.45 A55.00,55.00 0 0 1 214.65,67.87 L230.72,87.02 A30.00,30.00 0 0 0 220.46,104.79 Z" fill="#e34c26" stroke="#ffffff" stroke-width="1.5"/>
+  <path d="M214.65,67.87 A55.00,55.00 0 0 1 243.61,55.37 L246.52,80.20 A30.00,30.00 0 0 0 230.72,87.02 Z" fill="#663399" stroke="#ffffff" stroke-width="1.5"/>
+  <path d="M243.61,55.37 A55.00,55.00 0 0 1 250.00,55.00 L250.00,80.00 A30.00,30.00 0 0 0 246.52,80.20 Z" fill="#c6538c" stroke="#ffffff" stroke-width="1.5"/>
 </svg>
