@@ -27,7 +27,7 @@
   <text x="88.75" y="169" font-size="10" fill="#586069" text-anchor="middle">2020</text>
   <rect x="108.00" y="147.03" width="34.50" height="7.97" rx="2" fill="#95dea9"><title>2021 — 58 commits</title></rect>
   <text x="125.25" y="169" font-size="10" fill="#586069" text-anchor="middle">2021</text>
-  <rect x="144.50" y="143.31" width="34.50" height="11.69" rx="2" fill="#95dea9"><title>2022 — 85 commits</title></rect>
+  <rect x="144.50" y="145.10" width="34.50" height="9.90" rx="2" fill="#95dea9"><title>2022 — 72 commits</title></rect>
   <text x="161.75" y="169" font-size="10" fill="#586069" text-anchor="middle">2022</text>
   <rect x="181.00" y="132.59" width="34.50" height="22.41" rx="2" fill="#95dea9"><title>2023 — 163 commits</title></rect>
   <text x="198.25" y="169" font-size="10" fill="#586069" text-anchor="middle">2023</text>
@@ -35,6 +35,6 @@
   <text x="234.75" y="169" font-size="10" fill="#586069" text-anchor="middle">2024</text>
   <rect x="254.00" y="137.12" width="34.50" height="17.88" rx="2" fill="#95dea9"><title>2025 — 130 commits</title></rect>
   <text x="271.25" y="169" font-size="10" fill="#586069" text-anchor="middle">2025</text>
-  <rect x="290.50" y="57.92" width="34.50" height="97.08" rx="2" fill="#40c463"><title>2026 — 706 commits</title></rect>
+  <rect x="290.50" y="57.65" width="34.50" height="97.35" rx="2" fill="#40c463"><title>2026 — 708 commits</title></rect>
   <text x="307.75" y="169" font-size="10" fill="#586069" text-anchor="middle">2026</text>
 </svg>
