@@ -1,20 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="340" height="200" viewBox="0 0 340 200" font-family="'Segoe UI', Ubuntu, Sans-Serif">
   <rect x="0.5" y="0.5" width="339" height="199" rx="6" fill="#ffffff" stroke="#e4e2e2" stroke-opacity="1.00"/>
-  <text x="20" y="30" font-size="15" font-weight="600" fill="#0366d6">Most Commit Language (last year)</text>
+  <text x="20" y="30" font-size="14" font-weight="600" fill="#0366d6">Top Languages by Commits (last year)</text>
   <rect x="20" y="47" width="10" height="10" fill="#4F5D95" stroke="#ffffff" stroke-width="1"/>
-  <text x="36" y="55" font-size="11" fill="#586069">PHP 41.71%</text>
+  <text x="36" y="55" font-size="11" fill="#586069">PHP 42%</text>
   <rect x="20" y="67" width="10" height="10" fill="#3178c6" stroke="#ffffff" stroke-width="1"/>
-  <text x="36" y="75" font-size="11" fill="#586069">TypeScript 20.96%</text>
+  <text x="36" y="75" font-size="11" fill="#586069">TypeScript 21%</text>
   <rect x="20" y="87" width="10" height="10" fill="#f7523f" stroke="#ffffff" stroke-width="1"/>
-  <text x="36" y="95" font-size="11" fill="#586069">Blade 17.71%</text>
+  <text x="36" y="95" font-size="11" fill="#586069">Blade 18%</text>
   <rect x="20" y="107" width="10" height="10" fill="#f1e05a" stroke="#ffffff" stroke-width="1"/>
-  <text x="36" y="115" font-size="11" fill="#586069">JavaScript 7.49%</text>
+  <text x="36" y="115" font-size="11" fill="#586069">JavaScript 7%</text>
   <rect x="20" y="127" width="10" height="10" fill="#663399" stroke="#ffffff" stroke-width="1"/>
-  <text x="36" y="135" font-size="11" fill="#586069">CSS 5.73%</text>
+  <text x="36" y="135" font-size="11" fill="#586069">CSS 6%</text>
   <rect x="20" y="147" width="10" height="10" fill="#e34c26" stroke="#ffffff" stroke-width="1"/>
-  <text x="36" y="155" font-size="11" fill="#586069">HTML 2.64%</text>
+  <text x="36" y="155" font-size="11" fill="#586069">HTML 3%</text>
   <rect x="20" y="167" width="10" height="10" fill="#40c463" stroke="#ffffff" stroke-width="1"/>
-  <text x="36" y="175" font-size="11" fill="#586069">Other 3.76%</text>
+  <text x="36" y="175" font-size="11" fill="#586069">Other 4%</text>
   <path d="M250.00,55.00 A55.00,55.00 0 0 1 277.37,157.71 L264.93,136.02 A30.00,30.00 0 0 0 250.00,80.00 Z" fill="#4F5D95" stroke="#ffffff" stroke-width="1.5"/>
   <path d="M277.37,157.71 A55.00,55.00 0 0 1 210.70,148.47 L228.56,130.99 A30.00,30.00 0 0 0 264.93,136.02 Z" fill="#3178c6" stroke="#ffffff" stroke-width="1.5"/>
   <path d="M210.70,148.47 A55.00,55.00 0 0 1 198.11,91.77 L221.70,100.06 A30.00,30.00 0 0 0 228.56,130.99 Z" fill="#f7523f" stroke="#ffffff" stroke-width="1.5"/>
